@@ -14,13 +14,21 @@ Part 1
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/3.PNG)
 * Performing on group by on Treatment col and using count aggregate function
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/4.PNG)
+
+Part 2
+* Performing a left join on Gender between TechCompany and NonTechCompany
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/5.PNG)
+* Performing a group by on country and counting the occurrence and ordering in descending order
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/6.PNG) 
+* Fetching the 13th row
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/7.PNG)
 ### Output
 Part 1
 * Wrote to file
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out1.PNG)
 * Query Results:
-![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out2.PNG)
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out3.PNG)
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out4.PNG)
 
 ## Limitation/Issues
 ## References 
