@@ -12,7 +12,7 @@ Part 1
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/2.PNG)
 * Creating two temp tables (TechCompany & NonTechCompany) and performing an Union between them
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/3.PNG)
-* Performing on group by on Treatment col and using count aggregate function
+* Performing an group by on Treatment col and using count aggregate function
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/4.PNG)
 
 Part 2
