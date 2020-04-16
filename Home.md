@@ -23,18 +23,17 @@ Part 2
 * Fetching the 13th row
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/7.PNG)
 ### Output
-Part 1
+* Part 1
 * Data written to a file
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out1.PNG)
 * Query Results:
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out3.PNG)
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out4.PNG)
-Part 2
+* Part 2
 * Query results:
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out5.PNG)
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out6.PNG)
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out7.PNG)
 
-## Limitation/Issues
 ## References 
 https://spark.apache.org/docs/latest/api/python/index.html
