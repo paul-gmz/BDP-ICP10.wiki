@@ -1,6 +1,6 @@
 # ICP 10 (DataFrames & SQL in Pyspark)
 ## Introduction
-In this ICP, we work with Spark DataFrame and spark sql. Spark DataFrames are recent addition to Spark and provides very important features. It has the ability to scale, supports wide array of data formats & storage systems, and provides APIs for Python, Java, Scala and R. 
+In this ICP, we worked with Spark DataFrame and spark sql. Spark DataFrames are recent addition to Spark and provides very important features. It has the ability to scale, supports wide array of data formats & storage systems, and provides APIs for Python, Java, Scala and R. 
 
 ### Input
 Part 1
@@ -15,6 +15,13 @@ Part 1
 * Performing on group by on Treatment col and using count aggregate function
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/4.PNG)
 ### Output
+Part 1
+* Wrote to file
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out1.PNG)
+* Query Results:
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out2.PNG)
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out3.PNG)
+
 ## Limitation/Issues
 ## References 
 https://spark.apache.org/docs/latest/api/python/index.html
