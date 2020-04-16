@@ -24,11 +24,16 @@ Part 2
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/7.PNG)
 ### Output
 Part 1
-* Wrote to file
+* Data written to a file
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out1.PNG)
 * Query Results:
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out3.PNG)
 ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out4.PNG)
+Part 2
+* Query results:
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out5.PNG)
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out6.PNG)
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/out7.PNG)
 
 ## Limitation/Issues
 ## References 
