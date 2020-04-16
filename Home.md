@@ -3,6 +3,17 @@
 In this ICP, we work with Spark DataFrame and spark sql. Spark DataFrames are recent addition to Spark and provides very important features. It has the ability to scale, supports wide array of data formats & storage systems, and provides APIs for Python, Java, Scala and R. 
 
 ### Input
+Part 1
+* Importing the dataset and creating DataFrame
+ ![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/1.PNG)
+* Saving the data to a file
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/8.PNG)
+* Dropping duplicate data
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/2.PNG)
+* Creating two temp tables (TechCompany & NonTechCompany) and performing an Union between them
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/3.PNG)
+* Performing on group by on Treatment col and using count aggregate function
+![](https://github.com/paul-gmz/BDP-ICP10/blob/master/Documentation/4.PNG)
 ### Output
 ## Limitation/Issues
 ## References 
